@@ -1,0 +1,16 @@
+﻿type,type_zh,count,color
+person,人物,666,#4E79A7
+family,家族,26,#F28E2B
+institution,机构,270,#59A14F
+political-entity,政治主体,118,#E15759
+civilization,文明,52,#B07AA1
+culture,文化,171,#76B7B2
+place,地点,378,#EDC948
+building,建筑,102,#B6992D
+work,作品,353,#FF9DA7
+publication,出版物,237,#9C755F
+archive,档案,23,#BAB0AC
+term,术语,669,#1F77B4
+concept,观念,251,#6B6ECF
+event,事件,246,#D62728
+procedure,工序,204,#2CA02C
